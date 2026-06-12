@@ -13,7 +13,19 @@ Built with [ratatui](https://github.com/ratatui/ratatui) and [bollard](https://g
 - Keyboard-driven navigation, no mouse required
 - Start, stop and remove containers; remove images
 
+## Install
+
+```bash
+cargo install doctui
+```
+
 ## Usage
+
+```bash
+doctui
+```
+
+Or from source:
 
 ```bash
 cargo run
