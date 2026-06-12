@@ -1,0 +1,12 @@
+[package]
+name = "doctui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ratatui = { version = "0.29", features = ["crossterm"] }
+crossterm = "0.28"
+bollard = "0.18"
+tokio = { version = "1", features = ["full"] }
+color-eyre = "0.6"
+futures-util = "0.3"
