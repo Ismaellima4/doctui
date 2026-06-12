@@ -1,9 +1,11 @@
 [package]
 name = "doctui"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 description = "A TUI for Docker. Manage containers and images entirely from the terminal with keyboard shortcuts."
 license = "MIT"
+repository = "https://github.com/Ismaellima4/doctui"
+homepage = "https://github.com/Ismaellima4/doctui"
 
 [dependencies]
 ratatui = { version = "0.29", features = ["crossterm"] }
