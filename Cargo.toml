@@ -2,6 +2,8 @@
 name = "doctui"
 version = "0.1.0"
 edition = "2024"
+description = "A TUI for Docker. Manage containers and images entirely from the terminal with keyboard shortcuts."
+license = "MIT"
 
 [dependencies]
 ratatui = { version = "0.29", features = ["crossterm"] }
